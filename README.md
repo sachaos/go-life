@@ -6,10 +6,10 @@ Terminal based Conway's Game of Life. Implemented in Go.
 
 ## Features
 
-* Run on your terminal!
-* Insert pattern from presets
-* Color themes
-* Mouse editing
+- Run on your terminal!
+- Insert pattern from presets
+- Color themes
+- Mouse editing
 
 ## Install
 
@@ -18,17 +18,18 @@ Terminal based Conway's Game of Life. Implemented in Go.
 Go to release page and download.
 
 ```shell
-$ wget https://github.com/sachaos/go-life/releases/download/v0.4.0/go-life_darwin_amd64 -O /usr/local/bin/go-life
-$ chmod +x /usr/local/bin/go-life
+wget https://github.com/sachaos/go-life/releases/download/v0.4.0/go-life_darwin_amd64 -O /usr/local/bin/go-life
+chmod +x /usr/local/bin/go-life
 ```
 
 ### Manually Build
 
-You need go version 1.11.
+You need go version 1.11. and packer version 1 dependency
 
 ```shell
-$ git clone https://github.com/sachaos/go-life.git
-$ make install
+git clone https://github.com/sachaos/go-life.git
+cd go-life
+make install
 ```
 
 ## How to use
@@ -36,13 +37,13 @@ $ make install
 ### Start
 
 ```shell
-$ go-life
+go-life
 ```
 
 ### Set pattern & theme
 
 ```shell
-$ go-life --theme Ocean --pattern glider-gun
+go-life --theme Ocean --pattern glider-gun
 ```
 
 ### Load pattern
@@ -50,19 +51,19 @@ $ go-life --theme Ocean --pattern glider-gun
 #### Load from STDIN
 
 ```shell
-$ curl http://www.conwaylife.com/patterns/glider.rle | go-life --file -
+curl http://www.conwaylife.com/patterns/glider.rle | go-life --file -
 ```
 
 #### Load from file
 
 ```shell
-$ go-life --theme Ocean --file ./glider.lif
+go-life --theme Ocean --file ./glider.lif
 ```
 
 ### Help
 
 ```shell
-$ go-life --help
+go-life --help
 ```
 
 ### Keymap
