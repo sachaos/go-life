@@ -1,6 +1,6 @@
 module github.com/sachaos/go-life
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell v1.1.0
@@ -21,6 +21,6 @@ require (
 	github.com/pkg/errors v0.8.0 // indirect
 	github.com/smartystreets/assertions v0.0.0-20180927180507-b2de0cb4f26d // indirect
 	github.com/smartystreets/goconvey v0.0.0-20180222194500-ef6db91d284a // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/DATA-DOG/go-sqlmock.v1 v1.3.0 // indirect
 )
